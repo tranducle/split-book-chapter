@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "splitbook"
+version = "2.0.0"
+description = "Lean, accurate CLI & library for splitting digital and scanned PDF books into chapter files."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Tran Duc Le"},
+]
+requires-python = ">=3.10"
+keywords = ["pdf", "ebook", "book", "chapter", "splitter", "toc", "ocr", "pymupdf"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "pymupdf>=1.24.0",
+]
+
+[project.optional-dependencies]
+ocr = [
+    "rapidocr>=3.0.0",
+    "numpy>=1.24.0",
+]
+compress = [
+    "Pillow>=10.0.0",
+]
+all = [
+    "rapidocr>=3.0.0",
+    "numpy>=1.24.0",
+    "Pillow>=10.0.0",
+]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/tranducle/split-book-chapter"
+Repository = "https://github.com/tranducle/split-book-chapter"
+Issues = "https://github.com/tranducle/split-book-chapter/issues"
+
+[project.scripts]
+splitbook = "splitbook.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["splitbook*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

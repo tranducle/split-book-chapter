@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local book inputs, outputs & generated plans
+BOOK/
+output/
+*.pdf
+plan.json
+
+# Local agent / IDE / temp files
+.claude/
+.opencode/
+CLAUDE.md
+.repomixignore
+_Archive/
+_Delete/
+.vscode/
+.idea/
+repomix-output.xml
+logs.txt
+.DS_Store
+Thumbs.db

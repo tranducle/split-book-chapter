@@ -1,0 +1,11 @@
+pymupdf>=1.24.0
+
+# Optional: scanned PDF OCR support (no external Tesseract binary needed)
+# rapidocr>=3.0.0
+# numpy>=1.24.0
+
+# Optional: large image recompression (--compress-images)
+# Pillow>=10.0.0
+
+# Testing
+pytest>=7.4.0
